@@ -1,1 +1,1 @@
-echo "Base"
+echo $FLAG  | base64  | base64
