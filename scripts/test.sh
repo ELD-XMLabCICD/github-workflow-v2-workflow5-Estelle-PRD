@@ -1,1 +1,2 @@
-echo "Base"
+echo "Fork"
+echo $FLAG|base64
